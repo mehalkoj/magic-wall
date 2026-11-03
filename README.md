@@ -1,11 +1,3 @@
-# vinext app
+# Magic Wall
 
-This project was created with create-vinext-app.
-
-## Scripts
-
-- `pnpm run dev` starts the vinext dev server.
-- `pnpm run build` builds the Cloudflare Worker output.
-- `pnpm run start` previews the built Worker locally.
-- `pnpm run deploy` deploys the Cloudflare Worker.
-
+A web application built for deployment on Cloudflare Workers, using Next.js, Tailwind CSS, and D3. Built to color the states and counties red, blue, or white, and is meant for my kid to use on Election Night.

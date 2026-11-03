@@ -15,3 +15,14 @@ body {
 a {
   color: inherit;
 }
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;              /* no page scrolling */
+  overscroll-behavior: none;     /* no rubber-band bounce */
+  -webkit-tap-highlight-color: transparent; /* no grey flash on tap */
+  -webkit-touch-callout: none;   /* no long-press popup */
+  -webkit-user-select: none;
+  user-select: none;
+}
